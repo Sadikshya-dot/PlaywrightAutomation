@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Stray local artifacts, not part of the project
+/test
+attendance-debug.png
